@@ -8,23 +8,23 @@ spec:
     - layerset-cluster-use-project:[1.1]
   main:
     vendorHelmRendered:
-      ociChart: 'oci://docker.io/envoyproxy/gateway-helm'
+      ociChart: 'oci://docker.io/envoyproxy/gateway-crds-helm'
       moveFiles:
-        - source: 'crds/generated/gateway.envoyproxy.io_backends.yaml'
+        - source: 'templates/generated/gateway.envoyproxy.io_backends.yaml'
           destination: 'customresourcedefinition-backends.yaml'
-        - source: 'crds/generated/gateway.envoyproxy.io_backendtrafficpolicies.yaml'
+        - source: 'templates/generated/gateway.envoyproxy.io_backendtrafficpolicies.yaml'
           destination: 'customresourcedefinition-backendtrafficpolicies.yaml'
-        - source: 'crds/generated/gateway.envoyproxy.io_clienttrafficpolicies.yaml'
+        - source: 'templates/generated/gateway.envoyproxy.io_clienttrafficpolicies.yaml'
           destination: 'customresourcedefinition-clienttrafficpolicies.yaml'
-        - source: 'crds/generated/gateway.envoyproxy.io_envoyextensionpolicies.yaml'
+        - source: 'templates/generated/gateway.envoyproxy.io_envoyextensionpolicies.yaml'
           destination: 'customresourcedefinition-envoyextensionpolicies.yaml'
-        - source: 'crds/generated/gateway.envoyproxy.io_envoypatchpolicies.yaml'
+        - source: 'templates/generated/gateway.envoyproxy.io_envoypatchpolicies.yaml'
           destination: 'customresourcedefinition-envoypatchpolicies.yaml'
-        - source: 'crds/generated/gateway.envoyproxy.io_envoyproxies.yaml'
+        - source: 'templates/generated/gateway.envoyproxy.io_envoyproxies.yaml'
           destination: 'customresourcedefinition-envoyproxies.yaml'
-        - source: 'crds/generated/gateway.envoyproxy.io_httproutefilters.yaml'
+        - source: 'templates/generated/gateway.envoyproxy.io_httproutefilters.yaml'
           destination: 'customresourcedefinition-httproutefilters.yaml'
-        - source: 'crds/generated/gateway.envoyproxy.io_securitypolicies.yaml'
+        - source: 'templates/generated/gateway.envoyproxy.io_securitypolicies.yaml'
           destination: 'customresourcedefinition-securitypolicies.yaml'
   global:
     release:
